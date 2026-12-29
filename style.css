@@ -1,0 +1,194 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #FCEEF2;
+  color: #2B2D2F;
+  padding-bottom: 96px;
+}
+
+/* Выделенный Header */
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(255, 249, 251, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(43, 45, 47, 0.08);
+  box-shadow: 0 4px 16px rgba(186, 135, 150, 0.08);
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.app-header h1 {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.4px;
+  color: #2B2D2F;
+}
+
+.app-header p {
+  font-size: 12px;
+  color: #756B6E;
+  margin-top: 2px;
+}
+
+.header-badge {
+  background-color: #2B2D2F;
+  color: #FCEEF2;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 20px;
+  letter-spacing: 0.2px;
+}
+
+.container {
+  padding: 0 16px;
+}
+
+/* Сетка товаров 2 в ряд */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+
+.card {
+  background-color: #FFF9FB;
+  border: 1px solid rgba(43, 45, 47, 0.06);
+  border-radius: 18px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 6px 20px rgba(186, 135, 150, 0.12);
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  background-color: #F4DCE3;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #2B2D2F;
+  margin-bottom: 4px;
+}
+
+.price {
+  font-size: 15px;
+  font-weight: 700;
+  color: #756B6E;
+  margin-bottom: 12px;
+}
+
+/* Кнопка в стиле матового графита */
+.add-btn {
+  width: 100%;
+  background-color: #2B2D2F;
+  color: #FCEEF2;
+  border: none;
+  padding: 11px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.add-btn:active {
+  background-color: #1A1B1C;
+  transform: scale(0.97);
+}
+
+/* Нижняя панель с эффектом матового стекла */
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(252, 238, 242, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(43, 45, 47, 0.08);
+  padding: 12px 16px;
+  display: flex;
+  gap: 10px;
+}
+
+.checkout {
+  flex: 1;
+  background-color: #2B2D2F;
+  color: #FFFFFF;
+  border: none;
+  padding: 15px;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(43, 45, 47, 0.2);
+}
+
+.checkout:active {
+  background-color: #1A1B1C;
+  transform: scale(0.98);
+}
+
+.clear-btn {
+  background-color: #E6CBD3;
+  color: #2B2D2F;
+  border: none;
+  padding: 0 18px;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  display: none;
+}
+
+/* Контейнер для разделенной кнопки */
+.btn-group {
+  display: flex;
+  gap: 6px;
+  width: 100%;
+}
+
+.btn-group .add-btn {
+  flex: 1;
+  padding: 11px 6px;
+}
+
+/* Мини-кнопка удаления товара */
+.trash-btn {
+  width: 40px;
+  background-color: #EAD1D9;
+  color: #2B2D2F;
+  border: none;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.trash-btn:active {
+  background-color: #DFBCC7;
+  transform: scale(0.95);
+}
