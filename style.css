@@ -195,3 +195,118 @@ body {
   background-color: #DFBCC7;
   transform: scale(0.95);
 }
+
+/* Курсор-указатель на картинку и название для открытия описания */
+.card img, .title {
+  cursor: pointer;
+}
+
+/* Всплывающая шторка товара (Modal) */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(43, 45, 47, 0.45);
+  backdrop-filter: blur(4px);
+  z-index: 200;
+  display: none;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.modal-overlay.active {
+  display: flex;
+}
+
+.modal-sheet {
+  background-color: #FFF9FB;
+  width: 100%;
+  max-width: 480px;
+  border-radius: 24px 24px 0 0;
+  padding: 12px 20px 28px 20px;
+  box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.15);
+  animation: slideUp 0.22s ease-out;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+.modal-handle {
+  width: 40px;
+  height: 4px;
+  background-color: #E6CBD3;
+  border-radius: 4px;
+  margin: 0 auto 16px auto;
+}
+
+.modal-sheet img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 14px;
+  background-color: #F4DCE3;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.modal-header h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2B2D2F;
+}
+
+.modal-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2B2D2F;
+}
+
+.modal-desc {
+  font-size: 14px;
+  line-height: 1.45;
+  color: #756B6E;
+  margin-bottom: 16px;
+}
+
+.size-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2B2D2F;
+  margin-bottom: 8px;
+}
+
+.size-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.size-pill {
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: 1px solid #E6CBD3;
+  background-color: #FCEEF2;
+  color: #2B2D2F;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.size-pill.selected {
+  background-color: #2B2D2F;
+  color: #FCEEF2;
+  border-color: #2B2D2F;
+}
+
+.modal-add-btn {
+  width: 100%;
+}

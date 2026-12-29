@@ -25,6 +25,24 @@
     <button class="checkout" id="orderBtn" onclick="sendOrder()">Корзина пуста</button>
   </div>
 
+  <!-- Всплывающая карточка товара -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+    <div class="modal-sheet" onclick="event.stopPropagation()">
+      <div class="modal-handle"></div>
+      <img id="modalImg" src="" alt="">
+      <div class="modal-header">
+        <h3 id="modalTitle"></h3>
+        <span class="modal-price" id="modalPrice"></span>
+      </div>
+      <p class="modal-desc" id="modalDesc"></p>
+      
+      <div class="size-label">Выберите размер:</div>
+      <div class="size-list" id="modalSizes"></div>
+
+      <button class="checkout modal-add-btn" id="modalAddBtn">Добавить в корзину</button>
+    </div>
+  </div>
+
   <script src="app.js"></script>
 </body>
 </html>
