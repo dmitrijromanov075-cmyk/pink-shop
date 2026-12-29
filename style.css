@@ -9,7 +9,10 @@ body {
   background-color: #FCEEF2;
   color: #2B2D2F;
   padding-bottom: 96px;
+  max-width: 480px; /* Ограничиваем ширину как на телефоне */
+  margin: 0 auto;   /* Центрируем по середине экрана */
 }
+
 
 /* Выделенный Header */
 .app-header {

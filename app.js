@@ -11,10 +11,10 @@ if (tg) {
 }
 
 const products = [
-  { id: 1, name: 'Кроссовки Air', price: 5000, img: 'https://placehold.co' },
-  { id: 2, name: 'Худи черное', price: 3500, img: 'https://placehold.co' },
-  { id: 3, name: 'Кепка Classic', price: 1200, img: 'https://placehold.co' },
-  { id: 4, name: 'Рюкзак City', price: 4200, img: 'https://placehold.co' }
+  { id: 1, name: 'Кроссовки Air', price: 5000, img: 'images/image-boots.jpg' },
+  { id: 2, name: 'Худи черное', price: 3500, img: 'images/image-hudi.jpg' },
+  { id: 3, name: 'Кепка Classic', price: 1200, img: 'images/image-cup.jpg' },
+  { id: 4, name: 'Рюкзак City', price: 4200, img: 'images/image-back.jpg' }
 ];
 
 let cart = [];
@@ -104,8 +104,8 @@ function sendOrder() {
   const total = cart.reduce((sum, item) => sum + item.price, 0);
   const text = `Привет! Хочу заказать:%0A${itemsList}%0A%0AИтого: ${total} ₽`;
 
-  const username = 'YOUR_USERNAME';
-  const url = `https://t.me{username}?text=${text}`;
+  const username = 'Player2488';
+  const url = 'https://t.me' + username + '?text=' + text;
 
   if (tg && tg.openTelegramLink) {
     tg.openTelegramLink(url);
